@@ -123,7 +123,7 @@ export default function Home() {
           style={{ animation: "rise 0.9s ease both" }}
         >
           Happy Birthday,
-          <span className="mt-2 block text-[#f6c453]">Sriraj</span>
+          <span className="mt-2 block text-[#f6c453]">Harkitat</span>
         </h1>
         <p
           className="mt-5 max-w-md text-base leading-7 text-[#fff8ee]/80 sm:text-lg sm:leading-8"
@@ -143,7 +143,7 @@ export default function Home() {
         </button>
         {!lit ? (
           <p className="mt-3 text-sm tracking-wide text-[#f6c453]">
-            The candles are out. Happy birthday, Sriraj.
+            The candles are out. Happy birthday, Harkitat.
           </p>
         ) : null}
 
